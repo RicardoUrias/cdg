@@ -1,0 +1,6 @@
+{
+  "name": "Control de Gastos de Pareja",
+  "description": "Aplicación para el registro y balance consolidado de gastos compartidos en pareja con sincronización en tiempo real por categorías y subcategorías.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

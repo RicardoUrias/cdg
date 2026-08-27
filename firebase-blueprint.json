@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "expenses": {
+      "title": "Expenses",
+      "description": "Shared expense logs for couples",
+      "type": "object",
+      "properties": {
+        "amount": { "type": "number" },
+        "description": { "type": "string" },
+        "category": { "type": "string" },
+        "subcategory": { "type": "string" },
+        "date": { "type": "string" },
+        "paidBy": { "type": "string" },
+        "splitType": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["amount", "category", "date", "paidBy"]
+    },
+    "settings": {
+      "title": "Couple Settings",
+      "description": "Couple names, monthly budget, currency settings",
+      "type": "object",
+      "properties": {
+        "person1Name": { "type": "string" },
+        "person2Name": { "type": "string" },
+        "monthlyBudget": { "type": "number" }
+      }
+    }
+  }
+}
